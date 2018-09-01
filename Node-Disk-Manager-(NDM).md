@@ -1,6 +1,4 @@
-Welcome to the node-disk-manager(NDM) wiki! 
-
-NDM helps you manage the disks attached to the Kubernetes Nodes. 
+NDM helps you manage the disks attached to the Kubernetes Nodes. NDM can be used to extend the capabilities of Kubernetes to provide access to disk inventory across cluster. 
 
 NDM is containerized and can be installed on any Kubernetes Cluster. The sample deployment file for installing NDM is available as [ndm-operator.yaml](https://github.com/openebs/node-disk-manager/blob/master/ndm-operator.yaml). 
 
