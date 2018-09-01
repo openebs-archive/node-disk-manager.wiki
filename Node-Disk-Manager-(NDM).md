@@ -2,7 +2,7 @@ NDM helps you manage the disks attached to the Kubernetes Nodes. NDM can be used
 
 NDM is containerized and can be installed on any Kubernetes Cluster. The sample deployment file for installing NDM is available as [ndm-operator.yaml](https://github.com/openebs/node-disk-manager/blob/master/ndm-operator.yaml). 
 
-The current version of NDM supports the following:
+The current version of NDM supports the following features:
 - Discover block devices attached to a Kubernetes Node and add them as Disk custom resource. 
 - Detect block device addition/removal from a node.  
 - The Disk custom resource contains the following properties under `spec`: (depending on their availability):
