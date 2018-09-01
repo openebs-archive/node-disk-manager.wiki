@@ -13,8 +13,8 @@ The current version of NDM supports the following:
   * Capacity 
   * Sector Size
 - Disk custom resource is updated with following `labels`:
-  * hostname (kubernetes.io/hostname)
-  * disk-type (openebs.io/disk-type)
+  * hostname  (kubernetes.io/hostname)
+  * disk-type (ndm.io/disk-type)
 - Disk `status` can have the following values:
   * `Active` : Disk is detected on the node
   * `Inactive` : Disk was detected earlier but doesn't exist at the given node anymore. 
