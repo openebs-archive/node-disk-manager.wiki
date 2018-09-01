@@ -1,5 +1,7 @@
 
-NDM provisions Sparse Disks to help developer and/or ci systems to simulate disks. This feature also comes in handy to create some quick demo's for Kubernetes solutions that require disks to be available. NDM Sparse Disks are Linux truncated files of required size. 
+NDM provisions Sparse Disks to help developer and/or ci systems to simulate disks. This feature also comes in handy to create some quick demo's for Kubernetes solutions that require disks to be available. NDM Sparse Disks are Linux truncated files of required size.
+
+The creation of the sparse files by NDM can be controlled using the ENV parameters in [ndm-operator.yaml](https://github.com/openebs/node-disk-manager/blob/master/ndm-operator.yaml). 
 
 You can use the following ENV parameters of NDM to customize how sparse disks are created:
 - SPARSE_FILE_DIR : Host directory where the sparse files should be created. If not present, then sparse files and corresponding Disk CR will not be created
