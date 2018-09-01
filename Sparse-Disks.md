@@ -11,7 +11,11 @@ You can use the following ENV parameters of NDM to customize how sparse disks ar
 
 The naming convention for sparse file is as follows: <SPRASE_FILE_DIR>/\<count>-ndm-sparse.img
 
-Note: If there is an existing sparse file in the SPARSE_FILE_DIR, it will be re-used. This is to help with scenarios where data may be written to the sparse disks and need to be re-used across restarts of NDM. 
+Note: If there is an existing sparse file in the SPARSE_FILE_DIR, it will be re-used. This is to help with scenarios where data may be written to the sparse disks and need to be re-used across restarts of NDM.
+
+### Creating Sparse Disks on CentOS Node
+
+SELinux needs to be either disabled or the NDM pods given the privilege to create disks on the SPARSE_FILE_DIR
 
 ## Example Sparse Disk 
 ```
