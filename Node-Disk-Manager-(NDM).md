@@ -2,27 +2,33 @@ NDM helps you manage the disks attached to the Kubernetes Nodes. NDM can be used
 
 NDM is containerized and can be installed on any Kubernetes Cluster. The sample deployment file for installing NDM is available as [ndm-operator.yaml](https://github.com/openebs/node-disk-manager/blob/master/ndm-operator.yaml). 
 
-The current version of NDM supports the following features:
-- Discover block devices attached to a Kubernetes Node and add them as Disk custom resource. 
-- Detect block device addition/removal from a node.  
-- The Disk custom resource contains the following properties under `spec`: (depending on their availability):
-  * Device Path
-  * Device Links ( by id, by name) 
-  * Vendor and Model information
-  * WWN and Serial 
-  * Capacity 
-  * Sector Size
-- Disk custom resource is updated with following `labels`:
-  * hostname  (kubernetes.io/hostname)
-  * disk-type (ndm.io/disk-type)
-- Disk `status` can have the following values:
-  * `Active` : Disk is detected on the node
-  * `Inactive` : Disk was detected earlier but doesn't exist at the given node anymore. 
-  * `Unknown` : The NDM was stopped on the node where disk was last detected.  
+Features:
+- _**Discover**_ block devices attached to a Kubernetes Node 
+  * Discover block devices on startup - create and/or update status. 
+  * Maintain cluster-wide unique id of the disk using the following schemes:
+    - Hash of WWN, Serial, Vendor, Model ( if available and unique across nodes ) 
+    - Hash of Path, Hostname ( for ephemeral disks or if above values are unavailable)
+  * Detect block device addition/removal from a node and update the status of disk
+- _**Disk as Kubernetes custom resource**_ with following properties:
+  - `spec`: The following will be updated if they are available. 
+    * Device Path
+    * Device Links ( by id, by name) 
+    * Vendor and Model information
+    * WWN and Serial 
+    * Capacity 
+    * Sector Size
+  - `labels`:
+    * hostname  (kubernetes.io/hostname)
+    * disk-type (ndm.io/disk-type)
+  - `status` can have the following values:
+    * `Active` : Disk is detected on the node
+    * `Inactive` : Disk was detected earlier but doesn't exist at the given node anymore. 
+    * `Unknown` : The NDM was stopped on the node where disk was last detected.  
 
 Other Features:
-- Create sparse disks on the node. This is useful for Dev or CI systems, that need simulated disks for testing workloads. 
 - Configure Filters for the type of disks to be added as Disks. The filters can be configured either via vendor type or via device path pattern.
+- Create sparse disks on the node. This is useful for Dev or CI systems, that need simulated disks for testing workloads. 
+
 
 Examples of Discovered Disk:
 * GPD disk:
