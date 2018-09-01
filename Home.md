@@ -4,5 +4,5 @@ Welcome to the node-disk-manager wiki!
 * Installation 
 * Supported Disk Types
   * [GPD](../GPD)
-  * [GKE - Ephemeral Disks](../GKE---Local-SSDs---Ephemeral-Disks)
+  * [GKE - Ephemeral Disks](../GKE---Local-SSDs-or-Ephemeral-Disks)
   * [Sparse Disk](../Sparse-Disks)
