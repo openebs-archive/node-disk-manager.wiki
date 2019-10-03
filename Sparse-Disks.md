@@ -9,7 +9,7 @@ You can use the following ENV parameters of NDM to customize how sparse disks ar
 - SPARSE_FILE_SIZE : Size in bytes of the sparse files to be created
 - SPARSE_FILE_COUNT : Number of sparse files to created. 
 
-The naming convention for sparse file is as follows: <SPRASE_FILE_DIR>/\<count>-ndm-sparse.img
+The naming convention for sparse file is as follows: <SPARSE_FILE_DIR>/\<count>-ndm-sparse.img
 
 Note: If there is an existing sparse file in the SPARSE_FILE_DIR, it will be re-used. This is to help with scenarios where data may be written to the sparse disks and need to be re-used across restarts of NDM.
 
