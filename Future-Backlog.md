@@ -1,2 +1,0 @@
-1. BDC Claim Set to support claiming of multiple block devices at a given time. ClaimSet operator to support zone aware sheduling of BDCs. eg: each BD should be in different zones
-2. Geolocation information to the BlockDevices.
