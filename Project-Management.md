@@ -22,7 +22,7 @@ Specifically for NDM:
 
 ## Future WIP Backlogs
 
-This is a list of items that need to be further investigated before creating and issue. These are examples of items that came up during discussions with users and other collaborators. 
+This is a list of items that need to be further investigated before creating an issue. These are examples of items that came up during discussions with users and other collaborators. 
 
 1. BDC Claim Set to support claiming of multiple block devices at a given time. ClaimSet operator to support zone aware scheduling of BDCs. eg: each BD should be in different zones
 2. Geolocation information to the BlockDevices.
